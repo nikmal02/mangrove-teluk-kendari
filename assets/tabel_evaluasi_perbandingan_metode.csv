@@ -1,0 +1,5 @@
+Metode,Ciri,Akurasi,Balanced_accuracy,Presisi,Recall,F1,IoU
+SVM,warna saja,0.979,0.979,0.974,0.984,0.979,0.959
+SVM,warna + tekstur GLCM,0.981,0.981,0.979,0.983,0.981,0.963
+k-NN,warna saja,0.975,0.975,0.97,0.981,0.975,0.952
+k-NN,warna + tekstur GLCM,0.977,0.977,0.973,0.981,0.977,0.955
