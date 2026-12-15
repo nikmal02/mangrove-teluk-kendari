@@ -4,12 +4,13 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-SVM%20(RBF)%20%2B%20GLCM-F7931E?logo=scikitlearn&logoColor=white)
 ![Sentinel-2](https://img.shields.io/badge/Dataset-Copernicus%20Sentinel--2%20L2A%20(10m)-008080)
 
+Streamlit: https://pemantauan-mangrove-kendari.streamlit.app/
+
 Repositori ini berisi kode sumber aplikasi interaktif **Streamlit**, model *machine learning* terlatih (*pre-trained model*), serta seluruh dataset rekapitulasi hasil penelitian:
 
 > **"Analisis Perubahan Mangrove Menggunakan SVM dengan Ekstraksi Tekstur GLCM pada Sentinel-2 Multitemporal"**  
 > *Studi Kasus: Kawasan Pesisir dan Muara Teluk Kendari, Kota Kendari, Sulawesi Tenggara (2017–2026)*  
 > **Kelompok 13 — Program Studi Ilmu Komputer, Universitas Halu Oleo**
-Streamlit: https://pemantauan-mangrove-kendari.streamlit.app/
 ---
 
 ## 📋 Daftar Isi
