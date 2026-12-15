@@ -1,5 +1,4 @@
 # 🌿 Pemantauan Perubahan Tutupan Mangrove Teluk Kendari (2017–2026)
-Streamlit: https://pemantauan-mangrove-kendari.streamlit.app/
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard%20%26%20Live%20Inference-FF4B4B?logo=streamlit&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-SVM%20(RBF)%20%2B%20GLCM-F7931E?logo=scikitlearn&logoColor=white)
@@ -10,7 +9,7 @@ Repositori ini berisi kode sumber aplikasi interaktif **Streamlit**, model *mach
 > **"Analisis Perubahan Mangrove Menggunakan SVM dengan Ekstraksi Tekstur GLCM pada Sentinel-2 Multitemporal"**  
 > *Studi Kasus: Kawasan Pesisir dan Muara Teluk Kendari, Kota Kendari, Sulawesi Tenggara (2017–2026)*  
 > **Kelompok 13 — Program Studi Ilmu Komputer, Universitas Halu Oleo**
-
+Streamlit: https://pemantauan-mangrove-kendari.streamlit.app/
 ---
 
 ## 📋 Daftar Isi
